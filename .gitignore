@@ -1,6 +1,5 @@
 venv
 .idea
-.env
 /db.sqlite3
 /staticfiles/
 /media/catalogue/
@@ -19,10 +18,11 @@ __pycache__
 __pypackages__/
 
 # Environment
-.env
 .venv
 env/
 venv/
 ENV/
 test_json.json
 .env-production
+config.bat
+node_modules

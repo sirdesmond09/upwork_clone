@@ -24,6 +24,8 @@ from chats.middleware import TokenAuthMiddleware
 
 
 
+import utils.transport
+import utils.session
 application = ProtocolTypeRouter(
     {
         "http": django_asgi_app,
